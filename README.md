@@ -3,11 +3,11 @@ About r-logging-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/r-logging-feedstock/blob/main/LICENSE.txt)
 
-Home: https://CRAN.R-project.org/package=logging
+Home: https://github.com/WLOGSolutions/r-logging
 
 Package license: GPL-3.0-only
 
-Summary: logging is a pure R package that implements the ubiquitous log4j package.
+Summary: Pure R implementation of the ubiquitous log4j package. It offers hierarchic loggers, multiple handlers per logger, level based filtering, space handling in messages and custom formatting.
 
 Current build status
 ====================
